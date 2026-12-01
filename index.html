@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de gastos e ganhos</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav>
+        <a href="relatorio.html">Relatório</a>
+    </nav>
+
+    <h1>Registre suas transferências</h1>
+
+    <h2>Saldo Atual -> <span id="saldo">R$ 0,00</span></h2>
+
+    <p id="mensagem"></p>
+
+    <form action="" id="gestao">
+        <label for="descricao">Descrição: </label><br>
+        <input type="text" id="descricao" name="descricao"><br><br>
+
+        <label for="valor">Valor: </label><br>
+        <input type="number" id="valor" name="valor" step="0.01"><br><br>
+
+        <label for="data">Data: </label><br>
+        <input type="date" id="data" name="data"><br><br>
+
+        <label for="tipo">Tipo: </label><br>
+        <select id="tipo" name="tipo" required>
+            <option value="" selected disabled hidden>Tipo de Gasto</option>
+            <option value="receita">Receita</option>
+            <option value="despesa">Despesa</option>
+        </select><br><br>
+        
+        <div class="divCategoria">
+            <label for="categoria">Categoria do gasto: </label><br>
+            <select name="categoria" id="categoria" required>
+
+            </select><br><br>
+        </div>
+        
+        
+        <button type="submit">Cadastrar</button>
+    </form>
+
+    <script src="./js/script.js"></script>
+    
+</body>
+</html>

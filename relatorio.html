@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relatório</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav>
+        <a href="index.html">Cadastro</a>
+    </nav>
+
+    <h1>Relatório</h1>
+
+    <p id="vazio" hidden>
+        Nenhuma movimentação cadastrada ainda. <a href="index.html">Cadastre a primeira</a>.
+    </p>
+
+    <div id="conteudo">
+        <h2>Saldo: <span id="saldo"></span></h2>
+
+        <h2>Receitas</h2>
+        <table id="tabela-receitas">
+            <thead>
+                <tr>
+                    <th>Data</th>
+                    <th>Descrição</th>
+                    <th>Categoria</th>
+                    <th>Valor</th>
+                    <th>Ação</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+        <p>Total de receitas: <span id="total-receitas"></span></p>
+
+        <h2>Despesas</h2>
+        <table id="tabela-despesas">
+            <thead>
+                <tr>
+                    <th>Data</th>
+                    <th>Descrição</th>
+                    <th>Categoria</th>
+                    <th>Valor</th>
+                    <th>Ação</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+        <p>Total de despesas: <span id="total-despesas"></span></p>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
